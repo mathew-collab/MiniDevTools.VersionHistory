@@ -3,8 +3,8 @@
         {
             "packageId": "com.minidevtools.core",
             "displayName": "Core",
-            "latestVersion": "1.0.0",
-            "description": "The first version of the MiniDevTools Suite is now available! This is the resources update to the Core package that combines everything together perfectly.",
+            "latestVersion": "1.1.0",
+            "description": "Upgraded the github functionality to allow dynamic repository creation for new tools directly from the command center!",
             "isUrgent": false,
             "icon": "Icon_Core"
         },
