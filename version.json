@@ -79,6 +79,14 @@
             "description": "Two-tier critically-damped spring tethers for floating hands & limbs, velocity lean, root squash-and-stretch springs, knockback impulses, and per-unit hit-stop.",
             "isUrgent": false,
             "icon": "Icon_Bounce"
+        },
+        {
+            "packageId": "com.minidevtools.spriteforge.fx",
+            "displayName": "Sprite Forge: Shader & FX",
+            "latestVersion": "0.1.0",
+            "description": "Zero-allocation MaterialPropertyBlock Uber Shader with 1px pixel-perfect outlines, damage hit-flash, procedural pixel dissolve, and socket particle emitters.",
+            "isUrgent": false,
+            "icon": "Icon_Shimmer"
         }
     ]
 }
