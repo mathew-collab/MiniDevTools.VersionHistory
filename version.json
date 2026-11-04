@@ -63,6 +63,14 @@
             "description": "Updated the button priority for the dropdown menu in Unity",
             "isUrgent": false,
             "icon": "Icon_Brain"
+        },
+        {
+            "packageId": "com.minidevtools.spriteforge.combat",
+            "displayName": "Sprite Forge: Combat & Weapons",
+            "latestVersion": "0.1.0",
+            "description": "Zero-socket physics-driven procedural combat, pixel-canvas weapon presets, auto 1H/2H grid stances, stamina simulation, and dismemberment degradation.",
+            "isUrgent": false,
+            "icon": "Icon_Swords"
         }
     ]
 }
