@@ -71,6 +71,14 @@
             "description": "Zero-socket physics-driven procedural combat, pixel-canvas weapon presets, auto 1H/2H grid stances, stamina simulation, and dismemberment degradation.",
             "isUrgent": false,
             "icon": "Icon_Swords"
+        },
+        {
+            "packageId": "com.minidevtools.spriteforge.physics",
+            "displayName": "Sprite Forge: Physics",
+            "latestVersion": "0.1.0",
+            "description": "Two-tier critically-damped spring tethers for floating hands & limbs, velocity lean, root squash-and-stretch springs, knockback impulses, and per-unit hit-stop.",
+            "isUrgent": false,
+            "icon": "Icon_Bounce"
         }
     ]
 }
