@@ -59,8 +59,8 @@
         {
             "packageId": "com.minidevtools.codeatlas",
             "displayName": "Code Atlas",
-            "latestVersion": "1.0.0",
-            "description": "Obsidian-style Codebase Constellation Graph, 3-Tier IL & Asset Dependency Scanner, Dead-Code & Island Detector, Surgical [MDTAtlasTag] Injector, and Quarantine Manager for the MiniDevTools Suite.",
+            "latestVersion": "1.0.1",
+            "description": "Updated the button priority for the dropdown menu in Unity",
             "isUrgent": false,
             "icon": "Icon_Brain"
         }
