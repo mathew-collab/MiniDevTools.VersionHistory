@@ -55,6 +55,14 @@
             "description": "UI Overhaul to bring the tool up to the standards of the rest!",
             "isUrgent": false,
             "icon": "Icon_SpriteForge"
+        },
+        {
+            "packageId": "com.minidevtools.codeatlas",
+            "displayName": "Code Atlas",
+            "latestVersion": "1.0.0",
+            "description": "Obsidian-style Codebase Constellation Graph, 3-Tier IL & Asset Dependency Scanner, Dead-Code & Island Detector, Surgical [MDTAtlasTag] Injector, and Quarantine Manager for the MiniDevTools Suite.",
+            "isUrgent": false,
+            "icon": "Icon_Brain"
         }
     ]
 }
