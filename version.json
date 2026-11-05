@@ -3,8 +3,8 @@
         {
             "packageId": "com.minidevtools.core",
             "displayName": "Core",
-            "latestVersion": "1.1.0",
-            "description": "Upgraded the github functionality to allow dynamic repository creation for new tools directly from the command center!",
+            "latestVersion": "1.1.1",
+            "description": "Fixed the 7 second load time for the command center!",
             "isUrgent": false,
             "icon": "Icon_Core"
         },
