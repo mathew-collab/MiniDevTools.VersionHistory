@@ -3,8 +3,8 @@
         {
             "packageId": "com.minidevtools.core",
             "displayName": "Core",
-            "latestVersion": "1.1.1",
-            "description": "Fixed the 7 second load time for the command center!",
+            "latestVersion": "1.1.2",
+            "description": "Introduced the new MiniDevGames logo and added a built in Studio Splash screen animation to speed up the laoding of each game!",
             "isUrgent": false,
             "icon": "Icon_Core"
         },
