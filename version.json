@@ -35,8 +35,8 @@
         {
             "packageId": "com.minidevtools.uicomposer",
             "displayName": "UI Composer",
-            "latestVersion": "1.0.0",
-            "description": "Overhauled the interface and removed a ton of bugs to bring it to a stable release.",
+            "latestVersion": "1.1.0",
+            "description": "Overhauled the UI of the in-scene editor to be a dynamic bubble and massively improved the interface in the composer itself. Added support for converting legacy UI over to the new composer but this is yet to be tested.",
             "isUrgent": false,
             "icon": "Icon_UIComposer"
         },
