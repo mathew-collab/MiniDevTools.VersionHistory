@@ -35,8 +35,8 @@
         {
             "packageId": "com.minidevtools.uicomposer",
             "displayName": "UI Composer",
-            "latestVersion": "1.2.0",
-            "description": "Major changes to the backend to improve the UX of each page and how it all comes together. Tons of bug fixes too.",
+            "latestVersion": "1.2.1",
+            "description": "Tweaking the backend UI for the composer to introduce groups and tweaking pages through those nodes instead of the file view on the left.",
             "isUrgent": false,
             "icon": "Icon_UIComposer"
         },
