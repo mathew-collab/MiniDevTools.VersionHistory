@@ -35,8 +35,8 @@
         {
             "packageId": "com.minidevtools.uicomposer",
             "displayName": "UI Composer",
-            "latestVersion": "1.2.1",
-            "description": "Tweaking the backend UI for the composer to introduce groups and tweaking pages through those nodes instead of the file view on the left.",
+            "latestVersion": "1.2.2",
+            "description": "Fixed the prefab mode to now be fully supported.",
             "isUrgent": false,
             "icon": "Icon_UIComposer"
         },
