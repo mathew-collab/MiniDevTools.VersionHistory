@@ -35,8 +35,8 @@
         {
             "packageId": "com.minidevtools.uicomposer",
             "displayName": "UI Composer",
-            "latestVersion": "1.2.3",
-            "description": "Added a DataManager link to the asmdef",
+            "latestVersion": "1.3.0",
+            "description": "Substantial performance boost and QOL features for organisation.",
             "isUrgent": false,
             "icon": "Icon_UIComposer"
         },
