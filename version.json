@@ -35,8 +35,8 @@
         {
             "packageId": "com.minidevtools.uicomposer",
             "displayName": "UI Composer",
-            "latestVersion": "1.2.2",
-            "description": "Fixed the prefab mode to now be fully supported.",
+            "latestVersion": "1.2.3",
+            "description": "Added a DataManager link to the asmdef",
             "isUrgent": false,
             "icon": "Icon_UIComposer"
         },
