@@ -3,8 +3,8 @@
         {
             "packageId": "com.minidevtools.core",
             "displayName": "Core",
-            "latestVersion": "1.1.2",
-            "description": "Introduced the new MiniDevGames logo and added a built in Studio Splash screen animation to speed up the laoding of each game!",
+            "latestVersion": "1.1.3",
+            "description": "Improved the intro animation shader and script for the Studio Splash",
             "isUrgent": false,
             "icon": "Icon_Core"
         },
