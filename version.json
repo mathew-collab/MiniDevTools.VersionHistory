@@ -35,8 +35,8 @@
         {
             "packageId": "com.minidevtools.uicomposer",
             "displayName": "UI Composer",
-            "latestVersion": "1.3.0",
-            "description": "Substantial performance boost and QOL features for organisation.",
+            "latestVersion": "1.3.1",
+            "description": "Introduced an animated button script and fixed some of the moving animation issues where 2 pages would ever so slightly overlap.",
             "isUrgent": false,
             "icon": "Icon_UIComposer"
         },
